@@ -1,0 +1,22 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: spring-webflux-sql
+  r2dbc:
+    url: r2dbc:postgresql://ep-wild-bar-adzik9nv-pooler.c-2.us-east-1.aws.neon.tech/freddy_quispe_12?sslMode=REQUIRE
+    username: neondb_owner
+    password: npg_0BNvPhxksl8T
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
